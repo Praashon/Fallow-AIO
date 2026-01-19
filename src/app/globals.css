@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Raleway:wght@300;400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #264653;
+  --color-secondary: #2a9d8f;
+  --color-cta: #e76f51;
+  --color-background: #f0f3f5;
+  --color-foreground: #2f3e46;
+
+  --font-serif: "Lora", serif;
+  --font-sans: "Raleway", sans-serif;
+}
+
+:root {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
