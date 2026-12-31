@@ -1,36 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Fallow
 
-## Getting Started
+A quiet space for focused work. Type what you are doing, let the sound settle, and watch a small plant grow as the minutes add up.
 
-First, run the development server:
+## Features
+
+- **Sound mixer** with rain, forest, white noise and cafe layers, plus your own audio files
+- **Smart presets** that pick a mix from your task, so *coding* and *reading* sound different
+- **Binaural beats** generated in the browser, with a 40 Hz gamma mode and a 10 Hz alpha mode (headphones needed)
+- **Single-task mode** that hides everything except the one thing you are working on
+- **Natural durations** such as `1h 30m`, `45 min` or `1.5h`
+- **A growing garden** driven by your total focus time
+
+## Stack
+
+Next.js 16, React 19, TypeScript, Zustand, Framer Motion, Howler.js, Web Audio API, IndexedDB, Tailwind CSS
+
+## Run it locally
 
 ```bash
+git clone https://github.com/Praashon/Fallow-AIO.git
+cd Fallow-AIO
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Open http://localhost:3000. There is no backend and nothing to configure.
